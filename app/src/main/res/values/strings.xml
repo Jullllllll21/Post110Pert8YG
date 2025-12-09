@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Post110Pert8</string>
+    <string name="my_tasks">My Tasks</string>
+    <string name="today">HARI INI</string>
+    <string name="no_tasks_yet">No Tasks Yet</string>
+    <string name="empty_state_message">Nikmati hari liburmu atau\nmulai buat daftar baru!</string>
+    <string name="add_task_button_desc">Tombol untuk menambahkan tugas baru</string>
+    <string name="empty_state_image_desc">Ilustrasi keadaan kosong</string>
+</resources>
